@@ -223,8 +223,15 @@ function startLinks(root) {
     <div class="table-scroll"><table><thead><tr><th>Кампания</th><th>Код</th><th>Переходы</th><th>Действие</th></tr></thead><tbody></tbody></table></div>
     <h3 style="margin-top:1.25rem">Последние события</h3><ul class="log" id="link-log"></ul>
     <details class="panel link-notes"><summary>Что изменилось в интерфейсе</summary>
-      <ul class="case-list"><li>Показатели кампаний собраны в верхней части обзора.</li><li>Формы, карточки и навигация оформлены в одном стиле.</li><li>На узком экране показатели и поля переносятся в один столбец.</li></ul>
-      <a href="../assets/linkscope.jpg">Скриншот обновлённой версии</a>
+      <div class="table-scroll"><table>
+        <thead><tr><th scope="col">До переработки</th><th scope="col">После переработки</th></tr></thead>
+        <tbody>
+          <tr><td>Боковая панель показывала личный профиль и общий статус системы.</td><td>Панель сообщает, где хранятся данные, и объясняет, что можно сделать со ссылкой.</td></tr>
+          <tr><td>Навигация выделяла обзор и список ссылок. Создание ссылки открывалось отдельной кнопкой.</td><td>Все три раздела имеют активное состояние и доступные подписи.</td></tr>
+          <tr><td>Мобильные кнопки меню занимали 36 пикселей по ширине.</td><td>На телефоне кнопки выросли до 42 пикселей, а для прокручиваемой таблицы появилась подсказка.</td></tr>
+        </tbody>
+      </table></div>
+      <p><a href="../assets/linkscope.jpg">Скриншот обновлённой версии</a></p>
     </details>`;
   const form = root.querySelector('form');
   const table = root.querySelector('table');

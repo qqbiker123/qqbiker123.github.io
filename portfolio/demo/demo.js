@@ -288,11 +288,6 @@ function startMysql(root) {
   });
 }
 
-function startReport(root) {
-  root.innerHTML = `<h2>Пример отчёта</h2><p>Иллюстрация формата выгрузки с вымышленными значениями.</p><div class="table-scroll"><table><thead><tr><th>Кадр</th><th>Результат</th><th>Статус</th></tr></thead><tbody></tbody></table></div>`;
-  insertRows(root.querySelector('table'), [['00:04', '0', 'Распознано'], ['00:09', '10', 'Распознано'], ['00:14', '—', 'Проверить вручную']]);
-}
-
 function showMath(root) {
   root.innerHTML = `<h2>Как устроен урок</h2><ol class="case-list"><li>Прочитать короткое объяснение с примером.</li><li>Решить задачу или пройти решение с подсказками.</li><li>Вернуться к последнему уроку после перезапуска.</li></ol><p class="muted">Нативное приложение для macOS.</p>`;
 }
@@ -310,7 +305,6 @@ const entries = {
   mysql: ['MySQL с нуля на Mac', 'Пример упражнения из курса по моделированию базы данных.', startMysql],
   math: ['Курс по математике', 'Приложение для самостоятельного изучения школьной математики.', showMath],
   night: ['NIGHTLINK', 'Приложение для трансляции экрана и звука Mac на телефон.', showNight],
-  rtp: ['RTP Screen Scanner', 'Распознавание результата по экранной записи и сохранение журнала в виде таблицы.', startReport],
 };
 const entry = Object.prototype.hasOwnProperty.call(entries, project) ? entries[project] : null;
 if (entry) {

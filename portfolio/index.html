@@ -1,0 +1,140 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Работы Алексея Русина: веб-сервисы, интерактивные редакторы, учебные платформы и приложения для Mac.">
+  <title>Проекты — Алексей Русин</title>
+  <link rel="stylesheet" href="./portfolio.css">
+  <script defer src="./portfolio.js"></script>
+</head>
+<body>
+  <a class="skip" href="#projects">К проектам</a>
+  <header class="shell topbar">
+    <a class="brand" href="../"><span aria-hidden="true">A/</span> Алексей Русин</a>
+    <nav aria-label="Основное меню"><a href="#projects">Проекты</a><a href="../#contact">Связаться</a></nav>
+  </header>
+  <main class="shell">
+    <section class="hero" aria-labelledby="title">
+      <div class="hero-copy">
+        <p class="kicker">Веб-разработка и приложения</p>
+        <h1 id="title">Проекты,<br>которые можно <em>попробовать.</em></h1>
+        <p>От панели мониторинга и редактора схем до образовательной платформы и приложений для Mac.</p>
+        <a class="button primary" href="#projects">Смотреть работы</a>
+      </div>
+      <a class="hero-preview" href="./demo/?project=streampulse" aria-label="Открыть демо StreamPulse">
+        <span>StreamPulse <small>Мониторинг веб-сервисов</small></span>
+        <img src="./assets/streampulse.jpg" width="1000" height="563" alt="Панель StreamPulse с графиками и состоянием сервисов">
+      </a>
+    </section>
+    <section id="projects" aria-labelledby="projects-title">
+      <div class="section-head"><div><p class="kicker">Портфолио</p><h2 id="projects-title">Работы</h2></div>
+        <div class="filters" aria-label="Фильтр работ" hidden>
+          <button type="button" data-filter="all" aria-pressed="true">Все</button>
+          <button type="button" data-filter="web" aria-pressed="false">Веб-сервисы</button>
+          <button type="button" data-filter="education" aria-pressed="false">Обучение</button>
+          <button type="button" data-filter="mac" aria-pressed="false">macOS</button>
+        </div>
+      </div>
+      <p id="filter-status" class="sr-only" role="status"></p>
+      <div class="project-grid">
+        <article class="card" data-group="web">
+          <div class="thumb "><img src="./assets/streampulse.jpg" loading="lazy" alt="StreamPulse — интерфейс проекта"></div>
+          <div class="copy"><p class="kind">Веб-сервис</p><h3>StreamPulse</h3>
+            <p class="desc">Мониторинг доступности, времени ответа и инцидентов. В демо можно вызвать сбой и восстановить сервис.</p>
+            <div class="actions"><a href="./demo/?project=streampulse">Открыть демо<span class="sr-only"> — StreamPulse</span></a></div>
+          </div>
+        </article>
+        <article class="card" data-group="education web">
+          <div class="thumb "><img src="./assets/smm.jpg" loading="lazy" alt="SMM Academy — интерфейс проекта"></div>
+          <div class="copy"><p class="kind">Учебная платформа</p><h3>SMM Academy</h3>
+            <p class="desc">60 уроков, практические задания и тренажёр рабочих ситуаций. Прогресс сохраняется в браузере.</p>
+            <div class="actions"><a href="./smm/">Открыть курс<span class="sr-only"> — SMM Academy</span></a></div>
+          </div>
+        </article>
+        <article class="card" data-group="web">
+          <div class="thumb "><img src="./assets/pixelsync.jpg" loading="lazy" alt="PixelSync — интерфейс проекта"></div>
+          <div class="copy"><p class="kind">Совместный редактор</p><h3>PixelSync</h3>
+            <p class="desc">Пиксельный холст, история правок и экспорт PNG. В браузерном демо синхронизируются окна на одном устройстве.</p>
+            <div class="actions"><a href="./demo/?project=pixelsync">Открыть демо<span class="sr-only"> — PixelSync</span></a></div>
+          </div>
+        </article>
+        <article class="card" data-group="web">
+          <div class="thumb "><img src="./assets/flowcraft.jpg" loading="lazy" alt="FlowCraft — интерфейс проекта"></div>
+          <div class="copy"><p class="kind">Редактор схем</p><h3>FlowCraft</h3>
+            <p class="desc">Схема обработки заявки с редактированием блоков, проверкой переходов и экспортом в JSON.</p>
+            <div class="actions"><a href="./demo/?project=flowcraft">Открыть демо<span class="sr-only"> — FlowCraft</span></a></div>
+          </div>
+        </article>
+        <article class="card" data-group="web">
+          <div class="thumb "><img src="./assets/linkscope.jpg" loading="lazy" alt="LinkScope Pro — интерфейс проекта"></div>
+          <div class="copy"><p class="kind">Доработка интерфейса</p><h3>LinkScope Pro</h3>
+            <p class="desc">Обновление навигации, форм и мобильной версии панели управления ссылками. В демо есть клики и журнал переходов.</p>
+            <div class="actions"><a href="./demo/?project=linkscope">Открыть демо<span class="sr-only"> — LinkScope Pro</span></a></div>
+          </div>
+        </article>
+        <article class="card" data-group="web">
+          <div class="thumb map"><img src="./assets/worldforge.jpg" loading="lazy" alt="WorldForge — интерфейс проекта"></div>
+          <div class="copy"><p class="kind">Генератор карт</p><h3>WorldForge</h3>
+            <p class="desc">Генерация мира по seed, редактирование биомов и экспорт карты.</p>
+            <div class="actions"><a href="./demo/?project=worldforge">Открыть демо<span class="sr-only"> — WorldForge</span></a></div>
+          </div>
+        </article>
+        <article class="card" data-group="education">
+          <div class="thumb "><img src="./assets/yasno.jpg" loading="lazy" alt="Ясно — интерфейс проекта"></div>
+          <div class="copy"><p class="kind">Тренажёр логики</p><h3>Ясно</h3>
+            <p class="desc">72 задачи, подсказки и подбор сложности. Веб-версия сохраняет результаты на устройстве.</p>
+            <div class="actions"><a href="./yasno/">Открыть тренажёр<span class="sr-only"> — Ясно</span></a></div>
+          </div>
+        </article>
+        <article class="card" data-group="education">
+          <div class="thumb text-thumb mysql" aria-hidden="true">MySQL с нуля на Mac</div>
+          <div class="copy"><p class="kind">Учебный курс</p><h3>MySQL с нуля на Mac</h3>
+            <p class="desc">Курс по MySQL Workbench с заданиями, SQL-примерами и тренажёром связей. На странице показан сценарий работы с моделью.</p>
+            <div class="actions"><a href="./demo/?project=mysql">Открыть пример<span class="sr-only"> — MySQL с нуля на Mac</span></a></div>
+          </div>
+        </article>
+        <article class="card" data-group="mac">
+          <div class="thumb "><img src="./assets/leaf.jpg" loading="lazy" alt="Leaf Reader — интерфейс проекта"></div>
+          <div class="copy"><p class="kind">Приложение для Mac</p><h3>Leaf Reader</h3>
+            <p class="desc">Читалка с библиотекой, закладками и сквозной нумерацией страниц.</p>
+            <div class="actions"><a href="./assets/leaf.jpg">Посмотреть интерфейс<span class="sr-only"> — Leaf Reader</span></a></div>
+          </div>
+        </article>
+        <article class="card" data-group="mac education">
+          <div class="thumb text-thumb math" aria-hidden="true">Курс по математике</div>
+          <div class="copy"><p class="kind">Приложение для Mac</p><h3>Курс по математике</h3>
+            <p class="desc">Школьная программа с пошаговыми объяснениями, заданиями и сохранением прогресса.</p>
+            <div class="actions"><a href="./demo/?project=math">О кейсе<span class="sr-only"> — Курс по математике</span></a></div>
+          </div>
+        </article>
+        <article class="card" data-group="mac">
+          <div class="thumb text-thumb night" aria-hidden="true">NIGHTLINK</div>
+          <div class="copy"><p class="kind">Приложение для Mac</p><h3>NIGHTLINK</h3>
+            <p class="desc">Трансляция экрана и системного звука на телефон по локальной сети. Подключение через QR-код.</p>
+            <div class="actions"><a href="./demo/?project=night">О кейсе<span class="sr-only"> — NIGHTLINK</span></a></div>
+          </div>
+        </article>
+        <article class="card" data-group="web">
+          <div class="thumb "><img src="./assets/arbcalc.jpg" loading="lazy" alt="ArbCalc — интерфейс проекта"></div>
+          <div class="copy"><p class="kind">Калькулятор</p><h3>ArbCalc</h3>
+            <p class="desc">Расчёт распределения ставок для двух и трёх исходов, с учётом комиссий, округления и истории расчётов.</p>
+            <div class="actions"><a href="./arbcalc/">Открыть калькулятор<span class="sr-only"> — ArbCalc</span></a></div>
+          </div>
+        </article>
+        <article class="card" data-group="web">
+          <div class="thumb text-thumb rtp" aria-hidden="true">RTP Screen Scanner</div>
+          <div class="copy"><p class="kind">Обработка видео</p><h3>RTP Screen Scanner</h3>
+            <p class="desc">Распознавание результатов по записи экрана и выгрузка журнала. В портфолио показан пример отчёта на тестовых данных.</p>
+            <div class="actions"><a href="./demo/?project=rtp">Открыть пример<span class="sr-only"> — RTP Screen Scanner</span></a></div>
+          </div>
+        </article>
+      </div>
+    </section>
+    <footer class="footer">
+      <div><h2>Обсудим ваш проект?</h2><p>Расскажите, какую задачу надо решить.</p></div>
+      <a class="button primary" href="../#contact">Связаться</a>
+    </footer>
+  </main>
+</body>
+</html>

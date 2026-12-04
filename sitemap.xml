@@ -1,6 +1,9 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url>
-    <loc>https://qqbiker123.github.io/</loc>
-  </url>
+  <url><loc>https://qqbiker123.github.io/</loc></url>
+  <url><loc>https://qqbiker123.github.io/services/</loc></url>
+  <url><loc>https://qqbiker123.github.io/contacts/</loc></url>
+  <url><loc>https://qqbiker123.github.io/en/</loc></url>
+  <url><loc>https://qqbiker123.github.io/en/services/</loc></url>
+  <url><loc>https://qqbiker123.github.io/en/contacts/</loc></url>
 </urlset>
